@@ -1,0 +1,5 @@
+{
+  "name": "Canvas Creator",
+  "description": "A customizable canvas application that allows users to define dimensions and generate content using AI.",
+  "requestFramePermissions": []
+}
